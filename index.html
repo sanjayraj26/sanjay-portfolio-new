@@ -400,6 +400,24 @@
     .hero-circle{margin-top:23%}
     .hero-visual .frame .hero-circle img.hero-photo{width:106%}
   }
+
+  /* 24 Dec: compact pop-out card - thinner yellow band under hands,
+     caption clearly inside card, fits laptop 1366x768 */
+  .hero-visual .frame{padding:10px 22px 0}
+  .hero-circle{width:min(84%,400px);margin-top:19%}
+  .hero-visual .frame .hero-circle img.hero-photo{
+    left:-5%;top:-29%;width:110%;
+    clip-path:ellipse(45.5% 38.6% at 50% 61%);
+  }
+  .hero-visual .frame .hero-circle img.hero-photo-top{clip-path:inset(0 0 72% 0)}
+  .hero-visual .caption{padding:14px 4px 16px}
+  .hero-badge{bottom:66px}
+  @media(max-width:767px){
+    .hero-visual .frame{padding:8px 16px 0}
+    .hero-circle{width:min(86%,340px);margin-top:19%}
+    .hero-visual .frame .hero-circle img.hero-photo{width:110%}
+    .hero-badge{bottom:62px}
+  }
 </style>
 </head>
 <body>
